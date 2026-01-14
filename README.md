@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Rishu 👋
+
+- Electronic Student at Delhi University  
+- 💻 Learning Full-Stack Web Development  
+- Love building small projects and improving my skills  
+- Interested in Web Dev, UI/UX, and Open Source 
+- 🎯 Goal: Become a skilled & job-ready developer 
+
+### 🔗 Connect with me  
+LinkedIn: www.linkedin.com/in/rishu-kumar-63508431a
 
 <!--
 **rish093100-svg/rish093100-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
